@@ -28,6 +28,16 @@ supply or the aircraft power system. Recommended shutter interval:
 
 The official product page does not specify a geotagging or POS function for the 20L V1. Do not assume real-time EXIF geotagging or hot-shoe feedback; confirm the workflow in the user manual.
 
+## Trigger and parameter settings
+
+- PWM triggering via an ADTi PWM module
+- GPIO triggering directly from the flight controller
+- No MAVLink serial triggering
+
+Set parameters with the buttons on the ADTi control screen.
+
+Video: HDMI video output. RTSP requires an additional module, available from the ADTi website.
+
 ## Documentation
 
 - [Specifications](specifications/adti-20l-v1-specifications.md)
