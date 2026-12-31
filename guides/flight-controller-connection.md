@@ -6,8 +6,7 @@
 
 > **Applicability note (20L V1):** The official product page does not state MAVLink, QGroundControl camera-control or RTSP support for the 20L V1. The generic steps below apply only if your unit/manual confirms MAVLink support — confirm with ADTi before relying on them.
 >
-> **Geotagging:** The official product page does not specify a geotagging or POS function for the 20L V1. Do not assume real-time EXIF geotagging or hot-shoe feedback; confirm the workflow in the user manual.
-
+> **Geotagging:** 
 This guide applies to ADTi 20L V1 mapping cameras with PWM, GPIO and MAVLink
 trigger inputs. Parameter values below are the factory-recommended
 starting point; verify triggering on the bench before flight, and check

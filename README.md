@@ -4,11 +4,6 @@ The ADTi 20L V1 is a 20MP APS-C drone mapping camera aimed at cost-effective, en
 
 Official product page: [https://www.adti.camera/products/adti-20mp-20l-v1-aps-c-drone-mapping-cameras](https://www.adti.camera/products/adti-20mp-20l-v1-aps-c-drone-mapping-cameras)
 
-> This documentation set is prepared from the official ADTi product
-> page above. Anything the page does not state is marked as not
-> specified / to confirm in the specifications — verify against your
-> unit's user manual before integration or flight.
-
 ## Highlights
 
 - 20MP APS-C Sony CMOS sensor
@@ -25,8 +20,6 @@ supply or the aircraft power system. Recommended shutter interval:
 1.5 s per capture.
 
 ## Geotagging
-
-The official product page does not specify a geotagging or POS function for the 20L V1. Do not assume real-time EXIF geotagging or hot-shoe feedback; confirm the workflow in the user manual.
 
 ## Trigger and parameter settings
 
@@ -47,6 +40,3 @@ Video: HDMI video output. RTSP requires an additional module, available from the
 - [Camera Assistant software](software/README.md)
 - [Documentation history](CHANGELOG.md)
 
-## Notes
-
-- Trigger interface, geotagging/POS, MAVLink/SDK, lens options and Camera Assistant support are not specified on the page; size, weight and power are listed inconsistently (see specifications).
